@@ -1,0 +1,162 @@
+.compute-teaser {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 20px 0;
+  padding: 13px 16px;
+  border: 1px solid rgba(33, 150, 243, 0.3);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: linear-gradient(100deg, rgba(33, 150, 243, 0.1), rgba(0, 188, 212, 0.04));
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.compute-teaser strong,
+.compute-teaser span {
+  display: block;
+}
+
+.compute-teaser strong {
+  color: var(--text);
+  font-size: 15px;
+}
+
+.compute-teaser .compute-arrow {
+  flex: 0 0 auto;
+  font-size: 22px;
+}
+
+#computing {
+  scroll-margin-top: 160px;
+}
+
+.compute-panel {
+  padding: 32px;
+  border: 1px solid rgba(33, 150, 243, 0.24);
+  border-radius: var(--radius-xl);
+  background: radial-gradient(ellipse at top right, rgba(0, 188, 212, 0.1), transparent 65%), var(--bg-soft);
+  box-shadow: var(--shadow);
+}
+
+.compute-intro {
+  margin: 12px 0 24px;
+  color: var(--muted);
+}
+
+.compute-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 24px;
+}
+
+.compute-local,
+.compute-remote {
+  min-width: 0;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+.compute-local {
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.compute-label {
+  margin: 0 0 16px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.compute-inventory {
+  margin: 0;
+}
+
+.compute-device {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.compute-device dt {
+  min-width: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.compute-device dd {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.compute-extras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compute-extras li {
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.compute-remote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+  background: radial-gradient(ellipse at top right, rgba(0, 188, 212, 0.3), transparent 75%), #12365b;
+}
+
+.compute-remote .compute-label {
+  color: #a5e6ff;
+}
+
+.compute-remote h3 {
+  margin: 0;
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.compute-parallel {
+  margin: 12px 0;
+  color: #b9edff;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.compute-access {
+  margin: 0;
+  color: #e1eaf5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 820px) {
+  .compute-panel {
+    padding: 22px;
+  }
+
+  .compute-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .compute-local,
+  .compute-remote {
+    padding: 20px;
+  }
+}

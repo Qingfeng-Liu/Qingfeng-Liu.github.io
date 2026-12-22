@@ -876,7 +876,24 @@
         <div class="mini-title">Recent Papers</div>
         <h2 class="section-title">最近の論文</h2>
         <div class="paper-list">
-          <article class="paper-card" style="grid-template-columns: minmax(0, 1fr);">
+          <article class="paper-card">
+            <div class="paper-gallery" role="group" aria-label="応用イメージ / 原理図" data-pause="自動切り替えを一時停止" data-play="自動切り替えを再開">
+              <div class="paper-slides">
+                <a class="paper-figure paper-slide" href="Figures/papers/fedcoca-application.png" target="_blank" rel="noopener noreferrer" aria-label="複数の組織がそれぞれの文書データを保持したままマルチラベル分類を共同学習する応用イメージ">
+                  <img src="Figures/papers/fedcoca-application.png" width="1672" height="941" loading="lazy" alt="複数の組織がそれぞれの文書データを保持したままマルチラベル分類を共同学習する応用イメージ">
+                  <span>応用イメージ · クリックで拡大 ↗</span>
+                </a>
+                <a class="paper-figure paper-slide" hidden href="Figures/papers/fedcoca-method.png" target="_blank" rel="noopener noreferrer" aria-label="FedCoCAの原理図：共有条件付き確率行列によるローカル学習とアノテーション対象選択">
+                  <img src="Figures/papers/fedcoca-method.png" width="1672" height="941" loading="lazy" alt="FedCoCAの原理図：共有条件付き確率行列によるローカル学習とアノテーション対象選択">
+                  <span>クリックで拡大 ↗</span>
+                </a>
+              </div>
+              <div class="paper-gallery-controls" hidden>
+                <button class="paper-choice" type="button" aria-pressed="true">応用イメージ</button>
+                <button class="paper-choice" type="button" aria-pressed="false">原理図</button>
+                <button class="paper-playback" type="button" aria-label="自動切り替えを一時停止">Ⅱ</button>
+              </div>
+            </div>
             <div class="paper-body">
               <span class="paper-status">Working Paper</span>
               <h3>FedCoCA: Modeling Label Co-occurrence with Conditional Probabilities for Federated Multi-Label Active Learning</h3>

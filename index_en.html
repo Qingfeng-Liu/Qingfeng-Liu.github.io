@@ -808,7 +808,24 @@
         <div class="mini-title">Recent Papers</div>
         <h2 class="section-title">Recent Papers</h2>
         <div class="paper-list">
-          <article class="paper-card" style="grid-template-columns: minmax(0, 1fr);">
+          <article class="paper-card">
+            <div class="paper-gallery" role="group" aria-label="Application / Method" data-pause="Pause slideshow" data-play="Play slideshow">
+              <div class="paper-slides">
+                <a class="paper-figure paper-slide" href="Figures/papers/fedcoca-application.png" target="_blank" rel="noopener noreferrer" aria-label="Federated multi-label document classification across organizations (application illustration)">
+                  <img src="Figures/papers/fedcoca-application.png" width="1672" height="941" loading="lazy" alt="Federated multi-label document classification across organizations (application illustration)">
+                  <span>Application · Click to enlarge ↗</span>
+                </a>
+                <a class="paper-figure paper-slide" hidden href="Figures/papers/fedcoca-method.png" target="_blank" rel="noopener noreferrer" aria-label="FedCoCA conceptual diagram: shared conditional label probabilities guide local training and sample selection">
+                  <img src="Figures/papers/fedcoca-method.png" width="1672" height="941" loading="lazy" alt="FedCoCA conceptual diagram: shared conditional label probabilities guide local training and sample selection">
+                  <span>Click to enlarge ↗</span>
+                </a>
+              </div>
+              <div class="paper-gallery-controls" hidden>
+                <button class="paper-choice" type="button" aria-pressed="true">Application</button>
+                <button class="paper-choice" type="button" aria-pressed="false">Method</button>
+                <button class="paper-playback" type="button" aria-label="Pause slideshow">Ⅱ</button>
+              </div>
+            </div>
             <div class="paper-body">
               <span class="paper-status">Working Paper</span>
               <h3>FedCoCA: Modeling Label Co-occurrence with Conditional Probabilities for Federated Multi-Label Active Learning</h3>

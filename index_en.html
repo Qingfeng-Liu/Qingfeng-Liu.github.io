@@ -632,6 +632,16 @@
   <script src="assets/theme.js?v=1"></script>
   <link rel="stylesheet" href="assets/paper-gallery.css?v=1">
   <script src="assets/paper-gallery.js?v=2" defer></script>
+  <style>
+    /* Three-tier hero: lab identity, research philosophy, and research fields. */
+    .hero-side { grid-template-rows: minmax(260px, 1.25fr) auto minmax(160px, 0.7fr); }
+    .hero-side > .panel:first-child { display: grid; place-items: center; }
+    .hero-side > .panel:first-child .panel-inner { width: 100%; }
+    .hero-side > .dual-box > .metric { display: flex; flex-direction: column; justify-content: center; }
+    @media (max-width: 1080px) {
+      .hero-side { grid-template-rows: auto auto auto; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -683,19 +693,6 @@
             <span><strong>Compute power for ambitious AI research</strong>DGX Spark / RTX PRO 5000 Blackwell / NYU Torch parallel GPU computing</span>
             <span class="compute-arrow" aria-hidden="true">&darr;</span>
           </a>
-          <div style="margin: 22px 0 18px; padding: 16px 22px 16px 20px; border-left: 4px solid; border-image: linear-gradient(180deg, #007bff 0%, #6610f2 100%) 1; background: linear-gradient(135deg, rgba(0,123,255,0.07) 0%, rgba(102,16,242,0.04) 100%); border-radius: 0 16px 16px 0;">
-            <div style="font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px;">Research Philosophy</div>
-            <div style="font-size: 1.08rem; font-weight: 800; letter-spacing: 0.04em; margin-bottom: 5px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-              <span style="background: linear-gradient(90deg, #007bff 0%, #6610f2 100%); -webkit-background-clip: text; background-clip: text; color: transparent;">Argo Helm Intelligence</span>
-              <span style="font-size: 0.78em; font-weight: 700; color: var(--muted); letter-spacing: 0.08em; border: 1.5px solid rgba(0,123,255,0.35); border-radius: 6px; padding: 1px 7px;">aHi</span>
-            </div>
-            <div style="font-style: italic; color: var(--muted); font-size: 0.95rem; line-height: 1.6; letter-spacing: 0.01em;">
-              "Let intelligence become the Argo; let humanity remain at the helm."
-            </div>
-            <div style="margin-top: 10px;">
-              <a href="https://doi.org/10.5281/zenodo.19970390" target="_blank" rel="noopener noreferrer" style="font-size: 0.8rem; font-weight: 600; color: var(--accent-2) !important; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border: 1px solid rgba(0,123,255,0.3); border-radius: 20px; background: rgba(0,123,255,0.06); transition: background 0.18s;">▸ Working Paper (Zenodo)</a>
-            </div>
-          </div>
           <p class="lead">We combine data science, AI, and econometrics to advance analysis, prediction, and decision support for complex real-world problems.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#papers">Recent Papers</a>
@@ -720,6 +717,20 @@
             </div>
           </div>
 
+
+          <div style="margin: 0; padding: 16px 22px 16px 20px; border-left: 4px solid; border-image: linear-gradient(180deg, #007bff 0%, #6610f2 100%) 1; background: linear-gradient(135deg, rgba(0,123,255,0.07) 0%, rgba(102,16,242,0.04) 100%); border-radius: 0 16px 16px 0;">
+            <div style="font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px;">Research Philosophy</div>
+            <div style="font-size: 1.08rem; font-weight: 800; letter-spacing: 0.04em; margin-bottom: 5px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
+              <span style="background: linear-gradient(90deg, #007bff 0%, #6610f2 100%); -webkit-background-clip: text; background-clip: text; color: transparent;">Argo Helm Intelligence</span>
+              <span style="font-size: 0.78em; font-weight: 700; color: var(--muted); letter-spacing: 0.08em; border: 1.5px solid rgba(0,123,255,0.35); border-radius: 6px; padding: 1px 7px;">aHi</span>
+            </div>
+            <div style="font-style: italic; color: var(--muted); font-size: 0.95rem; line-height: 1.6; letter-spacing: 0.01em;">
+              "Let intelligence become the Argo; let humanity remain at the helm."
+            </div>
+            <div style="margin-top: 10px;">
+              <a href="https://doi.org/10.5281/zenodo.19970390" target="_blank" rel="noopener noreferrer" style="font-size: 0.8rem; font-weight: 600; color: var(--accent-2) !important; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border: 1px solid rgba(0,123,255,0.3); border-radius: 20px; background: rgba(0,123,255,0.06); transition: background 0.18s;">▸ Working Paper (Zenodo)</a>
+            </div>
+          </div>
 
           <div class="dual-box">
             <div class="metric">

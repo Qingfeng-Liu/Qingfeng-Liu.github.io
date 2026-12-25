@@ -685,6 +685,14 @@
   <script src="assets/paper-gallery.js?v=2" defer></script>
   <style>
     /* Three-tier hero: lab identity, research philosophy, and research fields. */
+    @media (min-width: 1081px) {
+      .hero-grid > div:first-child { display: flex; flex-direction: column; min-width: 0; }
+      .hero-grid > div:first-child > :not(.latest-update) { flex-shrink: 0; }
+      .hero-grid > div:first-child > .eyebrow { align-self: flex-start; max-width: 100%; }
+      .hero-grid > div:first-child > h2, .hero-grid > div:first-child > .lead { margin-bottom: 0; }
+      .hero-grid > div:first-child > .latest-update { display: flex; flex: 1 0 auto; flex-direction: column; justify-content: space-between; }
+      .hero-grid > div:first-child > .latest-update > a:last-child { align-self: flex-start; }
+    }
     .hero-side { grid-template-rows: minmax(max-content, 1.25fr) auto minmax(max-content, 0.7fr); }
     .hero-side > .panel:first-child { display: grid; place-items: center; }
     .hero-side > .panel:first-child .panel-inner { width: 100%; }

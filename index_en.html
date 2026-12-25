@@ -634,12 +634,13 @@
   <script src="assets/paper-gallery.js?v=2" defer></script>
   <style>
     /* Three-tier hero: lab identity, research philosophy, and research fields. */
-    .hero-side { grid-template-rows: minmax(260px, 1.25fr) auto minmax(160px, 0.7fr); }
-    .hero-side > .panel:first-child { display: grid; place-items: center; }
+    .hero-side { grid-template-rows: minmax(max-content, 1.25fr) auto minmax(max-content, 0.7fr); }
+    .hero-side > .panel:first-child { display: grid; place-items: center; background: linear-gradient(180deg, rgba(125, 211, 252, 0.14), rgba(255, 255, 255, 0.03)); border-color: rgba(35, 41, 70, 0.1); }
     .hero-side > .panel:first-child .panel-inner { width: 100%; }
-    .hero-side .compute-teaser { margin: 18px 0 0; padding: 14px 0 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; box-shadow: none; text-align: left; font-size: 13px; line-height: 1.55; }
-    .hero-side .compute-teaser strong { font-size: 14px; line-height: 1.45; margin-bottom: 4px; }
-    .hero-side > .dual-box > .metric { display: flex; flex-direction: column; justify-content: center; }
+    .hero-side .compute-teaser { margin: 18px 0 0; padding: 14px 0 0; border: 0; border-top: 1px solid rgba(35, 41, 70, 0.1); border-radius: 0; background: transparent; box-shadow: none; text-align: left; color: #1565c0; font-weight: 500; font-size: 13px; line-height: 1.55; }
+    .hero-side .compute-teaser strong { color: #232946; font-weight: 700; font-size: 14px; line-height: 1.45; margin-bottom: 4px; }
+    .hero-side .compute-teaser .compute-arrow { color: #1565c0; font-weight: 500; }
+    .hero-side > .dual-box > .metric { display: flex; flex-direction: column; justify-content: center; justify-content: safe center; min-width: 0; overflow-wrap: anywhere; }
     @media (max-width: 1080px) {
       .hero-side { grid-template-rows: auto auto auto; }
     }
@@ -711,9 +712,9 @@
         <div class="hero-side">
           <div class="panel">
             <div class="panel-inner" style="text-align:center;">
-              <img src="Figures/DSELab_logo/DSELab_logo_00.png" alt="DSE Lab Logo" style="max-height:150px; margin:auto;">
+              <img src="Figures/DSELab_logo/DSELab_logo_00.png" alt="DSE Lab Logo" style="max-height:200px; margin:auto;">
               <a class="compute-teaser" href="#computing">
-                <span><strong>Compute power for ambitious AI research</strong>DGX Spark / RTX PRO 5000 Blackwell / NYU Torch parallel GPU computing</span>
+                <span><strong>DSELab Computing Resources for AI Research</strong>DGX Spark / RTX PRO 5000 Blackwell / NYU Torch parallel GPU computing</span>
                 <span class="compute-arrow" aria-hidden="true">&darr;</span>
               </a>
             </div>
